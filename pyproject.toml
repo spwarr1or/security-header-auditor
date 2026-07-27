@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "security-header-auditor"
+version = "0.1.0"
+description = "Initial scaffold for Security Header Auditor"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Santiago Patiño Guerrero" }]
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/security_header_auditor"]

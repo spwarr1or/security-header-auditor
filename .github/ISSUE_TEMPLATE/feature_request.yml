@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a scoped, defensive improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe the user need without private or corporate information.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed outcome
+      description: Include scope, alternatives and measurable acceptance criteria.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: The proposal is defensive and uses only permitted data and systems.
+          required: true
